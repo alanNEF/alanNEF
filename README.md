@@ -1,15 +1,15 @@
 <h1 align="center">Hi, I'm Alan</h1>
 <h3 align="center">A computer science student</h3>
 <h3> About me </h3>  
-<p>I'm a sophomore at UMass Amherst who is passionate about computer science and software development. I have interests in software engineering, data science, and machine learning. I'm currently a software developer for UMass BUILD. I love meeting cool people and collaborating on projects. So, feel free to reach out!</p>
+<p>I'm a Senior at UMass Amherst who is passionate about computer science and software development. I have interests in software engineering, data science, and machine learning. I'm currently looking for projects to collaborate on. So, feel free to reach out!</p>
 
-- 🔭 I’m currently working for [Amorcer](https://github.com/Amorcer)
+- 🔭 I’m currently working for [BUILD](https://github.com/build-umass)
 
 - 🌱 I’m currently learning **AI/ML**
 
-- 💬 Ask me about **Java, HTML/CSS, JavaScript, TypeScript, Python**
+- 💬 Ask me about **Java, HTML/CSS, JavaScript, TypeScript, Python, Product**
 
-- ⚡ Fun fact **I can solve a Rubik's Cube!**
+- ⚡ Fun fact **I have been to 17 countries**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
