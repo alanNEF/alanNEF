@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Alan</h1>
-<h3 align="center">A computer science student</h3>
+<h3 align="center">Passionate Builder</h3>
 <h3> About me </h3>  
 <p>I'm a Senior at UMass Amherst who is passionate about computer science and software development. I have interests in software engineering, data science, and machine learning. I'm currently looking for projects to collaborate on. So, feel free to reach out!</p>
 
