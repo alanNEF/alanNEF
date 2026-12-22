@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **AI/ML**
 
-- 💬 Ask me about **Java, HTML/CSS, JavaScript, TypeScript, Python, Product**
+- 💬 Ask me about **Systems, AI Agents, AI Workflows, Product**
 
 - ⚡ Fun fact **I have been to 17 countries**
 
